@@ -1,0 +1,4 @@
+Skills:
+- Java
+- Git
+- Problem Solving
